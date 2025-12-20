@@ -41,7 +41,7 @@ while True:
         name=input("Enter Student name: ")
         age=input("Enter Student age: ")
         course=input("Enter Student Course: ")
-        marks=input("Enter St3udnet Marks: ")
+        marks=input("Enter Studnet Marks: ")
 
         row.append(id)
         row.append(name)
